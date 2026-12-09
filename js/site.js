@@ -1,6 +1,6 @@
 (() => {
   const SCHOOL_EMAIL = "mpsjaisinghpur@gmail.com";
-  const LOGIN_URL = "https://ranjanravi.com/school/frontend/login.html";
+  const LOGIN_URL = "https://school.raviramamangalam.com/login.html";
   const shell = document.getElementById("shell");
   const pages = [...document.querySelectorAll(".page")];
   const navLinks = [...document.querySelectorAll(".nav a[data-id]")];
